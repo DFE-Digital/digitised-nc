@@ -1,0 +1,14 @@
+<Solution>
+	<Folder Name="/src/">
+		<Project Path="src/DigitisedNc.Web/DigitisedNc.Web.csproj" />
+	</Folder>
+	<Folder Name="/src/DigitisedNc.Web.Node/">
+		<File Path="src/DigitisedNc.Web.Node/package.json" />
+		<File Path="src/DigitisedNc.Web.Node/package-lock.json" />
+		<File Path="src/DigitisedNc.Web.Node/esbuild.config.js" />
+		<File Path="src/DigitisedNc.Web.Node/scripts/app.js" />
+		<File Path="src/DigitisedNc.Web.Node/styles/scss/application.scss" />
+		<File Path="src/DigitisedNc.Web.Node/THIRD-PARTY-NOTICES.txt" />
+	</Folder>
+	<Project Path="tests/DigitisedNc.Web.UnitTests/DigitisedNc.Web.UnitTests.csproj" />
+</Solution>
