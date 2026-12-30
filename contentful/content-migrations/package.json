@@ -1,0 +1,19 @@
+{
+  "name": "content-migrations",
+  "version": "1.0.0",
+  "description": "migration scripts for programmatic contentful changes",
+  "main": "run-migration.js",
+  "scripts": {
+    "migration": "node run-migration.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "contentful-migration": "^4.23.2",
+    "dotenv": "^16.4.7"
+  },
+  "overrides": {
+    "uuid": "^11.1.1"
+  }
+}
