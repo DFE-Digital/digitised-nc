@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="jest tests" tests="9" failures="0" errors="0" time="4.699">
+  <testsuite name="main.js" errors="0" failures="0" skipped="2" timestamp="2026-12-15T10:01:45" time="1.433" tests="2">
+    <testcase classname="main.js should handle invalid filename" name="main.js should handle invalid filename" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname="main.js should execute change function when valid file is provided" name="main.js should execute change function when valid file is provided" time="0">
+      <skipped/>
+    </testcase>
+  </testsuite>
+  <testsuite name="main.js" errors="0" failures="0" skipped="2" timestamp="2026-12-15T10:01:46" time="0.081" tests="2">
+    <testcase classname="main.js should handle invalid filename" name="main.js should handle invalid filename" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname="main.js should execute change function when valid file is provided" name="main.js should execute change function when valid file is provided" time="0">
+      <skipped/>
+    </testcase>
+  </testsuite>
+  <testsuite name="getAndValidateClient" errors="0" failures="0" skipped="0" timestamp="2026-12-15T10:01:46" time="0.194" tests="3">
+    <testcase classname="getAndValidateClient should create and return a valid client when environment is valid" name="getAndValidateClient should create and return a valid client when environment is valid" time="0.004">
+    </testcase>
+    <testcase classname="getAndValidateClient should throw an error when environment is invalid" name="getAndValidateClient should throw an error when environment is invalid" time="0.025">
+    </testcase>
+    <testcase classname="getAndValidateClient should throw an error when environment variables are missing" name="getAndValidateClient should throw an error when environment variables are missing" time="0.002">
+    </testcase>
+  </testsuite>
+  <testsuite name="content-types.js" errors="0" failures="0" skipped="0" timestamp="2026-12-15T10:01:47" time="0.162" tests="2">
+    <testcase classname="content-types.js AllContentTypes should contain the current content model types and array references" name="content-types.js AllContentTypes should contain the current content model types and array references" time="0.003">
+    </testcase>
+    <testcase classname="content-types.js runForEachContentType should call the callback for each content type" name="content-types.js runForEachContentType should call the callback for each content type" time="0.001">
+    </testcase>
+  </testsuite>
+</testsuites>
