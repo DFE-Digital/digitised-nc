@@ -1,0 +1,42 @@
+﻿<!DOCTYPE html>
+<html lang="en" class="govuk-template">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#003a69" />
+    <title>@ViewData["Title"] - Digitised NC</title>
+    <link rel="stylesheet" href="~/frontend/css/application.css" asp-append-version="true" />
+</head>
+<body class="govuk-template__body app-body">
+    <govuk-skip-link href="#main-content">Skip to main content</govuk-skip-link>
+    <header class="dfe-header">
+        <div class="dfe-width-container dfe-header__container">
+            <div class="dfe-header__logo">
+                <a class="dfe-header__link" href="https://www.gov.uk/government/organisations/department-for-education" aria-label="Department for Education">
+                    <img src="~/frontend/assets/dfe/dfe-logo.png" class="dfe-logo" alt="Department for Education" width="136" height="80" />
+                    <img src="~/frontend/assets/dfe/dfe-logo-alt.png" class="dfe-logo-hover" alt="Department for Education" width="136" height="80" />
+                </a>
+            </div>
+        </div>
+        <div class="dfe-width-container dfe-header__service-name">
+            <a class="dfe-header__link--service" asp-controller="Home" asp-action="Index">Digitised NC</a>
+        </div>
+    </header>
+    <div class="app-content">
+        <div class="govuk-width-container">
+            <main class="govuk-main-wrapper" id="main-content" tabindex="-1">
+                @RenderBody()
+            </main>
+        </div>
+    </div>
+    <footer class="govuk-footer app-footer">
+        <div class="govuk-width-container">
+            <p class="govuk-body">
+                <a class="govuk-footer__link" href="https://www.gov.uk/government/organisations/department-for-education">Department for Education</a>
+            </p>
+        </div>
+    </footer>
+    <script type="module" src="~/frontend/js/app.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>
