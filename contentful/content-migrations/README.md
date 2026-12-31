@@ -56,6 +56,16 @@ Contentful webhooks fire on every content change. Running a migration with the w
 | `20261215-1013-add-richtext-type.js` | Adds a new `textBody` content type with fields for `internalName` and `richText` |
 | `20261215-1403-remove-unused-fields.js` | Removes unpopulated fields from content types |
 | `20261215-1504-add-internal-name.js` | Adds an `internalName` field to all content types and populates it from existing fields |
+| `20261230-1145-add-replacement-fields-for-richtext.js` | Adds single-entry reference fields restricted to `textBody`, using the shared rich text replacements configuration |
+| `20261230-1146-create-replacement-richtext-entries.js` | Converts source text to rich text in linked `textBody` entries, naming them from the replacement field and parent internal name |
+| `20261230-1147-remove-richtext-replaced-fields.js` | Deletes the original fields specified in the shared rich text replacements configuration |
+| `20261231-1145-add-name-fields.js` | Adds required Symbol `name` fields to specified content types and populates them from `title`, logging and setting placeholders for empty titles |
+| `20261231-1215-make-internal-name-entry-title.js` | Sets `internalName` as the entry display field for all content types in the shared content types helper |
+| `20261231-1216-remove-replaced-title-fields.js` | Deletes `title` from the content types listed in its `contentTypeIds` array |
+
+### Removing replaced title fields
+
+Populate `contentTypeIds` in `20261231-1216-remove-replaced-title-fields.js`; list only one type to test first. Before running, verify that its titles have been copied into the replacement fields and run `20261231-1215-make-internal-name-entry-title.js` so `title` is no longer the display field. Check that applications no longer depend on `title` and back up the environment: deleting the field removes its stored values. An empty list is rejected, and rerunning for a type whose `title` has already been removed will fail.
 
 ## See also
 
